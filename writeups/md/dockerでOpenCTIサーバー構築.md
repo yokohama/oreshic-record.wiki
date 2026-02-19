@@ -105,11 +105,11 @@ opencti-docker-worker-3                       opencti/worker:6.0.8              
 
 ブラウザで、`http://localhost:8080` にアクセス。
 
-![](./img/s3/2024/03/範囲を選択_135.jpg)
+![](./images/2024_03_456e9e2c.jpg)
 
 .envのデフォルトのままなので、`admin@opencti.io` と `ChangeMePlease` でログイン。無事に動きました。
 
-![](./img/s3/2024/03/範囲を選択_136-1024x523.jpg)
+![](./images/2024_03_af79fd5d.jpg)
 
 ```
 $ df -h
@@ -260,11 +260,11 @@ connector-misp:
 
 この後、必要な項目を編集していくが、先にMISP_KEYをMISPサーバーから取得します。
 
-![](./img/s3/2024/03/範囲を選択_138-1024x634.jpg)
+![](./images/2024_03_6bc26215.jpg)
 
 今回は、`OpenCTI` 様に新たに作成しました。
 
-![](./img/s3/2024/03/範囲を選択_141-1024x293.jpg)
+![](./images/2024_03_38583a29.jpg)
 
 また、CONNECTOR_IDに使用する、uuidを作成します。
 

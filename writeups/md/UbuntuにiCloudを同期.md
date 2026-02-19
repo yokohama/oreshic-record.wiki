@@ -16,7 +16,7 @@ sudo snap install icloud-notes-linux-client
 
 最初にAppleIdのログインが必要ですが、こんな感じです。
 
-![](./img/s3/2023/11/範囲を選択_004.jpg) ![](./img/s3/2023/11/範囲を選択_005-1024x687.jpg)
+![](./images/2023_11_501377da.jpg) ![](./images/2023_11_82b5f1f9.jpg)
 
 ### 課題感
 

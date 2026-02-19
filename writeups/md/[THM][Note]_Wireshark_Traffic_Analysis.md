@@ -20,7 +20,7 @@
 udp.dstport in { 55..70 }
 ```
 
-![](./img/s3/2023/06/範囲を選択_213.png)
+![](./images/2023_06_73b27d2a.png)
 
 ### Task3
 
@@ -28,7 +28,7 @@ udp.dstport in { 55..70 }
 
 ### カラムの追加手順）
 
-![](./img/s3/2023/06/範囲を選択_240.png) ![](./img/s3/2023/06/範囲を選択_241.png) ![](./img/s3/2023/06/範囲を選択_242.png)
+![](./images/2023_06_830f0254.png) ![](./images/2023_06_744df2d1.png) ![](./images/2023_06_8f0d27b5.png)
 
 ### 考え方）
 
@@ -49,7 +49,7 @@ http && eth.dst == 00:0c:29:e2:18:b4
 eth.dst == 00:0c:29:e2:18:b4 && http contains "uname"
 ```
 
-![](./img/s3/2023/06/範囲を選択_243.png)
+![](./images/2023_06_4d43ac2d.png)
 
 - 結果は7件だが、ログイン以外のパスも含まれているので、URLや中身をよく見る。
 
@@ -73,7 +73,7 @@ eth.dst == 00:0c:29:e2:18:b4 && http contains "uname"
 - 対象のパケットの詳細ペインより、Flagsの中身をみる。
 - 対象となるフラグの部分を右クリックして、フィルターに反映させる。
 
-![](./img/s3/2023/06/範囲を選択_247.png)
+![](./images/2023_06_d5619407.png)
 
 - 作成されたフィルターに出題のホスト名を条件に追加してフィルターする。
 
@@ -87,7 +87,7 @@ nbns.name contains "LIVALJM" && nbns.flags.opcode == 5
 
 - とりあえず、dhcpでフィルター
 
-![](./img/s3/2023/06/範囲を選択_250.png)
+![](./images/2023_06_ca05cbc0.png)
 
 - リストからそれっぽいもの「Request」を見つけて詳細ペインで内容を確認。
 - Requested IP Addressがあるので、右クリックでフィルターに反映させる。ここでのIPアドレスの中身は重要ではない。検索フィルターを再利用したいだけ。
@@ -99,7 +99,7 @@ dhcp.option.requested_ip_address == 172.16.13.85
 
 - 検索結果のパケット詳細ペインからホスト名を探す。
 
-![](./img/s3/2023/06/範囲を選択_251.png)
+![](./images/2023_06_7af003cd.png)
 
 ### What is the IP address of the user "u5"? (Enter the address in defanged format.)
 
@@ -123,7 +123,7 @@ dhcp.option.requested_ip_address == 172.16.13.85
 - もっと良い方法はないか？
 - データ部分に、diffie-hellmanとか、sha256とか、おなじみのプロトコルのキーワードが見つかる。さて、もっとよく見ると答も書いてある。
 
-![](./img/s3/2023/06/範囲を選択_252.png)
+![](./images/2023_06_dea068d3.png)
 
 ### Task6
 
@@ -139,7 +139,7 @@ ftp.request && ftp.request.command != "PASS" && ftp.request.command != "USER" &&
 
 検証）("PASS" \| "USER" \| "QUIT")の様に纏められないか？
 
-![](./img/s3/2023/06/範囲を選択_253.png)
+![](./images/2023_06_1e3732a9.png)
 
 - ファイル名が見つかる
 - 視点をレスポンスに変えてフィルターを実行
@@ -148,7 +148,7 @@ ftp.request && ftp.request.command != "PASS" && ftp.request.command != "USER" &&
 ftp.response.arg contains "resume.doc"
 ```
 
-![](./img/s3/2023/06/範囲を選択_254.png)
+![](./images/2023_06_1b2d7d0f.png)
 
 ### Task7
 
@@ -158,7 +158,7 @@ ftp.response.arg contains "resume.doc"
 
 - User-Agentをカラムにすると見やすい
 
-![](./img/s3/2023/06/範囲を選択_256.png) ![](./img/s3/2023/06/範囲を選択_257.png)
+![](./images/2023_06_efb1a8b1.png) ![](./images/2023_06_4aee4f94.png)
 
 ###  What is the packet number with a subtle spelling difference in the user agent field?
 
@@ -166,7 +166,7 @@ ftp.response.arg contains "resume.doc"
 
 - 兎に角よく見る
 
-![](./img/s3/2023/06/範囲を選択_258.png)
+![](./images/2023_06_3a13e430.png)
 
 ### Locate the "Log4j" attack starting phase and decode the base64 command. What is the IP address contacted by the adversary? (Enter the address in defanged format and exclude "{}".)
 
@@ -189,4 +189,4 @@ ftp.response.arg contains "resume.doc"
 
 デフォルトでは、Denyのルールが作成されるが、問題はAllowを出題しているの注意。
 
-![](./img/s3/2023/06/範囲を選択_263.png)
+![](./images/2023_06_046b011d.png)

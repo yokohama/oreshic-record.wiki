@@ -13,17 +13,17 @@
 - Splunkの使い方に慣れる意味でじっくり試しながらやっていくのがいい。
 - このタスクでは検索の方法と必要な項目の追加などの操作を覚え、調査範囲を絞り込んでいく。
 
-![](./img/s3/2023/07/範囲を選択_300.png)
+![](./images/2023_07_ebd4a18a.png)
 
 - フィルターに指定した、「suricata」はIDSのログソース
 - src_ipは、webに多数アクセスがあったものを選択してみる
 
-![](./img/s3/2023/07/範囲を選択_301.png) ![](./img/s3/2023/07/範囲を選択_302.png)
+![](./images/2023_07_03a0ba5a.png) ![](./images/2023_07_8370af8e.png)
 
 - IDSではシグネチャを観たい。
 - 項目に、「signature」を追加
 
-![](./img/s3/2023/07/範囲を選択_303.png)
+![](./images/2023_07_3cdc2f53.png)
 
 ####  What is the CMS our web server is using?
 
@@ -31,17 +31,17 @@
 
 - URLから判断。
 
-![](./img/s3/2023/07/範囲を選択_304.png)
+![](./images/2023_07_36353633.png)
 
 ####  What is the web scanner, the attacker used to perform the scanning attempts?
 
 ##### 考え方）
 
-![](./img/s3/2023/07/範囲を選択_306.png)
+![](./images/2023_07_21597d82.png)
 
 - http_user_agentをフィルターに追加して、結果をよく読む。
 
-![](./img/s3/2023/07/範囲を選択_305.png)
+![](./images/2023_07_264b42fb.png)
 
 - 拡張HTTPヘッダーに書かれている。
 
@@ -51,7 +51,7 @@
 
 - 左の項目リストより、「dest_ip」で検索
 
-![](./img/s3/2023/07/範囲を選択_307.png)
+![](./images/2023_07_ba3ed5ff.png)
 
 ### Task5
 
@@ -91,7 +91,7 @@ rex field=form_data "passwd=(?<a>\w+)"
 table _time src_ip uri http_user_agent 
 ```
 
-![](./img/s3/2023/07/範囲を選択_040.bmp)
+![](./images/2023_07_0810d03a.bmp)
 
 ####  Against which username was the brute force attempt made?
 
@@ -104,7 +104,7 @@ table _time src_ip uri http_user_agent
 index=botsv1 sourcetype=stream:http dest_ip="192.168.250.70" src_ip="23.22.63.114" http_method=POST form_data=*username*passwd* | rex field=form_data "username=(?<a>\w+)" | table _time src_ip uri http_user_agent a form_data
 ```
 
-![](./img/s3/2023/07/範囲を選択_041.bmp)
+![](./images/2023_07_aa6f0f76.bmp)
 
 #### What was the correct password for admin access to the content management system running **imreallynotbatman.com**?
 
@@ -118,7 +118,7 @@ index=botsv1 sourcetype=stream:http dest_ip="192.168.250.70" src_ip="40.80.148.4
 | table _time src_ip uri a
 ```
 
-![](./img/s3/2023/07/範囲を選択_042.bmp)
+![](./images/2023_07_3e3934e1.bmp)
 
 #### How many unique passwords were attempted in the brute force attempt?
 
@@ -150,7 +150,7 @@ index=botsv1 sourcetype=stream:http dest_ip="192.168.250.70" src_ip="40.80.148.4
 index=botsv1 "3791.exe" sourcetype=xmlwineventlog EventCode=1 CommandLine="3791.exe"
 ```
 
-![](./img/s3/2023/07/範囲を選択_043.bmp)
+![](./images/2023_07_c218c300.bmp)
 
 ####  Looking at the logs, which user executed the program 3791.exe on the server?
 
@@ -158,7 +158,7 @@ index=botsv1 "3791.exe" sourcetype=xmlwineventlog EventCode=1 CommandLine="3791.
 
 - 同じログから辿れる
 
-![](./img/s3/2023/07/範囲を選択_044.bmp)
+![](./images/2023_07_c569e392.bmp)
 
 ### Task7
 
@@ -173,7 +173,7 @@ index=botsv1 "3791.exe" sourcetype=xmlwineventlog EventCode=1 CommandLine="3791.
 index=botsv1 imreallynotbatman.com sourcetype=fortigate_utm dest_ip="192.168.250.70" sql
 ```
 
-![](./img/s3/2023/07/範囲を選択_046.bmp)
+![](./images/2023_07_427760f1.bmp)
 
 ### Task9
 
@@ -184,7 +184,7 @@ index=botsv1 imreallynotbatman.com sourcetype=fortigate_utm dest_ip="192.168.250
 - 答えがあるのではなく、推測しないといけないので結構難しい。
 - 「ヒント」をクリックすると、otx.alienvault.comを使えとある。
 
-![](./img/s3/2023/08/範囲を選択_048.bmp)
+![](./images/2023_08_01badfea.bmp)
 
 - ここからわかったドメインと、名前からメアドを推測。
 
@@ -200,7 +200,7 @@ index=botsv1 imreallynotbatman.com sourcetype=fortigate_utm dest_ip="192.168.250
 
 - threadminerのページの情報から探す。
 
-![](./img/s3/2023/08/範囲を選択_049.bmp)
+![](./images/2023_08_9bcf86e9.bmp)
 
 ####  What is the name of the Malware associated with the Poison Ivy Infrastructure?
 

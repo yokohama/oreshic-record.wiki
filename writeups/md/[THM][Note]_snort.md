@@ -12,7 +12,7 @@
 
 よく読むしか無い。
 
-![](./img/s3/2023/06/範囲を選択_187.png)
+![](./images/2023_06_c1000b5d.png)
 
 #### According to the official description of the snort, what kind of NIPS is it?
 
@@ -24,7 +24,7 @@
 
 <https://www.manpagez.com/man/8/snort/>
 
-![](./img/s3/2023/05/範囲を選択_149.png)
+![](./images/2023_05_4a5b99f9.png)
 
 ### Task4
 
@@ -34,7 +34,7 @@
 
 ひたすらコマンドの実行結果を読む。泥臭いことやって出力結果など身体でなれていくことも大切。
 
-![](./img/s3/2023/05/範囲を選択_148.png)
+![](./images/2023_05_07101610.png)
 
 ### Task6
 
@@ -46,7 +46,7 @@
 
 また、問題には４番目とあるので、「-n」オプションも有効に使うと答えが早く見つかる。
 
-![](./img/s3/2023/05/範囲を選択_151.png)
+![](./images/2023_05_573e9493.png)
 
 ### Read the "**snort.log.1640048004"** file with Snort; what is the number of the **"TCP port 80"** packets?
 
@@ -60,7 +60,7 @@ BPF Filterについて学ぶ。使い方をいろいろ調べよう。
 $ sudo snort -r <logファイル> 'tcp port 80'
 ```
 
-![](./img/s3/2023/05/範囲を選択_152.png)
+![](./images/2023_05_32417adb.png)
 
 ### Task7
 
@@ -72,7 +72,7 @@ $ sudo snort -r <logファイル> 'tcp port 80'
 
 snortを終了された時の標準出力のレポートに答えが書いてある。
 
-![](./img/s3/2023/05/範囲を選択_153.png)
+![](./images/2023_05_af39cdb1.png)
 
 ### 課題
 
@@ -88,7 +88,7 @@ snortを終了された時の標準出力のレポートに答えが書いてあ
 
 ひたすら出力結果のレポートを読みなれるという感じ。
 
-![](./img/s3/2023/05/範囲を選択_154.png)
+![](./images/2023_05_7a347c92.png)
 
 ### 課題
 
@@ -117,7 +117,7 @@ $ snort -c local.rules -A full -l . -r task9.pcap
 
 そうすると、
 
-![](./img/s3/2023/05/範囲を選択_155.png)
+![](./images/2023_05_ffe496c9.png)
 
 さて、結果に「１」と書いてありますが、どこに詳細が記録されているでしょうか？答えは実行したコマンドのオプションにあります。
 

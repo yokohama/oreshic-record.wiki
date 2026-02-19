@@ -12,7 +12,7 @@
 
 フィルター結果のパケット数をココを見る。
 
-![](./img/s3/2023/06/範囲を選択_207.png)
+![](./images/2023_06_f6945295.png)
 
 ### Task6
 
@@ -24,7 +24,7 @@
 
 チェックサムは、IPヘッダーとTCPとUDPのヘッダーにあるため、どれなのかは問題からは解らない。TCPヘッダーで調査をすると正解。
 
-![](./img/s3/2023/06/範囲を選択_209.png) 
+![](./images/2023_06_c3d8fdc9.png) 
 
 ### Use the existing filtering button to filter the traffic. What is the number of displayed packets?
 
@@ -32,4 +32,4 @@
 
 右下のProfileは、「Cchecksum Control」のままやらないとハマる。
 
-![](./img/s3/2023/06/範囲を選択_210.png)
+![](./images/2023_06_c1eb69f1.png)

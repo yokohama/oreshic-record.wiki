@@ -36,7 +36,7 @@ $ open a.dat
 - From欄を偽造していないかチェック。
 - From欄はBase64エンコーディングされているのでコピーしてデコードしてみる。
 
-![](./img/s3/2023/08/範囲を選択_050.bmp)
+![](./images/2023_08_f252e1d0.bmp)
 
 - base64以外のメタ情報を除外
 - 以下のコマンドを実行
@@ -51,7 +51,7 @@ $ echo "VGhhbmsgeW91ISBIb21lIERlcG90" | base64 -d
 
 - FROM欄をデコードした流れと一緒。
 
-![](./img/s3/2023/08/範囲を選択_051.bmp)
+![](./images/2023_08_7d3df09d.bmp)
 
 ```
 $ echo "T3JkZXIgUGxhY2VkIDogWW91ciBPcmRlciBJRCBPRDIzMjE2NTcwODkyOTEgUGxhY2VkIFN1Y2Nlc3NmdWxseQ==" | base64 -d
@@ -64,4 +64,4 @@ $ echo "T3JkZXIgUGxhY2VkIDogWW91ciBPcmRlciBJRCBPRDIzMjE2NTcwODkyOTEgUGxhY2VkIFN1
 - CLICK HEREのURLを探す
 - デファング記法で回答を求められている
 
-![](./img/s3/2023/08/範囲を選択_052.bmp)
+![](./images/2023_08_84ee8989.bmp)

@@ -13,7 +13,7 @@ $ systemctl start ssh
 $ ss -antu
 ```
 
-![](./img/s3/2023/03/範囲を選択_189.png)
+![](./images/2023_03_36e986dd.png)
 
 ### sshクライアント側でカギの作成
 
@@ -71,4 +71,4 @@ hogehoge_rsa.pub（公開キー）の内容が、サーバー上のauthorized_ke
 sshサーバー$ ls .ssh/authorized_keys
 ```
 
-![](./img/s3/2023/03/範囲を選択_190.png)
+![](./images/2023_03_4fba92b1.png)

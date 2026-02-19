@@ -11,11 +11,11 @@
 - ProcessMonitorのホルダを開いて、Procmonを起動
 - 読み込みが兎に角重いが、辛抱しよう。
 
-![](./img/s3/2023/11/範囲を選択_001-2.jpg)
+![](./images/2023_11_8f5dac7c.jpg)
 
 - FileからOpenを選択して、Logfileを開く。
 
-![](./img/s3/2023/11/範囲を選択_0012.jpg)
+![](./images/2023_11_58264d46.jpg)
 
 ####  What is the process ID of "notepad.exe"?
 
@@ -23,19 +23,19 @@
 
 - 大量のプロセスが存在するので、filterを使用する。
 
-![](./img/s3/2023/11/範囲を選択_002.jpg)
+![](./images/2023_11_98816a70.jpg)
 
 - notepad.exeに絞り込んで調査する。
 
-![](./img/s3/2023/11/範囲を選択_001-3.jpg)
+![](./images/2023_11_968bee68.jpg)
 
 #### What is the parent process ID of the previous process?
 
-![](./img/s3/2023/11/範囲を選択_001-5.jpg)
+![](./images/2023_11_d2cbf2c4.jpg)
 
 ####  What is the integrity level of the process?
 
-![](./img/s3/2023/11/範囲を選択_001-6.jpg)
+![](./images/2023_11_d2cbf2c4.jpg)
 
 ### Task3
 
@@ -44,7 +44,7 @@
 - 表示をプロセスとスレッドのみにする。
 - Operationが、Thread Createを探す。
 
-![](./img/s3/2023/11/範囲を選択_001-7.jpg)
+![](./images/2023_11_035ee6af.jpg)
 
 ####  What is the stack argument of the previous thread? 
 
@@ -83,11 +83,11 @@
 
 - フィルターを追加
 
-![](./img/s3/2023/11/範囲を選択_001-8.jpg)
+![](./images/2023_11_cd552a2f.jpg)
 
 - 簡易フィルターも、スレッドとプロセスだけにする。
 
-![](./img/s3/2023/11/範囲を選択_001-9.jpg)
+![](./images/2023_11_ea5699a6.jpg)
 
 ### Task6
 
@@ -97,11 +97,11 @@
 
 ####  Open "notepad.exe" in Detect It Easy and answer the questions below.
 
-![](./img/s3/2023/11/範囲を選択_001-10.jpg)
+![](./images/2023_11_0bb94fa0.jpg)
 
 - ブラウズから以下のパスの「notepad.exe」を指定。
 
-![](./img/s3/2023/11/範囲を選択_001-11.jpg)
+![](./images/2023_11_25dcb624.jpg)
 
 #### What is the entry point reported by DiE?
 
@@ -116,17 +116,17 @@
 - .dataは、PEのセクション内にあるので探す。
 - メモリの先頭のアドレスを探す。
 
-![](./img/s3/2023/11/範囲を選択_001-13.jpg)
+![](./images/2023_11_88633e18.jpg)
 
 ####  What string is located at the offset "0001f99c"?
 
 - Hexで開く
 
-![](./img/s3/2023/11/範囲を選択_001-15.jpg)
+![](./images/2023_11_98f4a395.jpg)
 
 - 出題のメモリアドレスを探す。
 
-![](./img/s3/2023/11/範囲を選択_001-14.jpg)
+![](./images/2023_11_c3559f6b.jpg)
 
 ### Task7
 

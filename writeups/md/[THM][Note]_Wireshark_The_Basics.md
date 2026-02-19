@@ -44,7 +44,7 @@ Go to packet number 39765 Look at the "packet details pane". Right-click on the 
 
 Edit =\> Find Packetで検索、よく探す。
 
-![](./img/s3/2023/06/範囲を選択_199.png)
+![](./images/2023_06_0b7fccb7.png)
 
 ### What is the name of the second artist?
 
@@ -53,11 +53,11 @@ Edit =\> Find Packetで検索、よく探す。
 - HTTPストリームを開いて上からクライアントがどの様なリクエストを送っているかをURLで見ていく。
 - その中に、それっぽいものがある。
 
-![](./img/s3/2023/06/範囲を選択_200.png)
+![](./images/2023_06_906ce2f1.png)
 
 - HTMLを注意深く読んでいく。が、webアプリの作成経験がないと勘所が中々難しいかもしれない。
 
-![](./img/s3/2023/06/範囲を選択_202.png)
+![](./images/2023_06_65ed443b.png)
 
 ### What is the name of the second artist?
 
@@ -65,4 +65,4 @@ Edit =\> Find Packetで検索、よく探す。
 
 - HTMLをよく読む
 
-![](./img/s3/2023/06/範囲を選択_204.png)
+![](./images/2023_06_f2290484.png)

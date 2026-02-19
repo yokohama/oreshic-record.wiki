@@ -12,7 +12,7 @@
 - 開発者ツールを開く。
 - htmlやjavascriptのソースコードを読み、該当部分を見つける。
 
-![](./img/s3/2023/12/範囲を選択_030-1024x603.jpg)
+![](./images/2023_12_7a846b57.jpg)
 
 ### Task3
 
@@ -28,7 +28,7 @@ $ ping -h
 
 - ICMP header sizeなどで検索
 
-![](./img/s3/2023/12/範囲を選択_032.jpg)
+![](./images/2023_12_f022079d.jpg)
 
 #### Does MS Windows Firewall block ping by default? (Y/N)
 
@@ -63,7 +63,7 @@ $ ping -h
 - 説明文に従い、対象のサーバーにtelnet接続をする。
 - 説明文に従い、HTTPのコマンドを送信する。
 
-![](./img/s3/2023/12/範囲を選択_033.jpg)
+![](./images/2023_12_f3f6c7f9.jpg)
 
 ####  What is the version of the running server (on port 80 of the VM)?
 

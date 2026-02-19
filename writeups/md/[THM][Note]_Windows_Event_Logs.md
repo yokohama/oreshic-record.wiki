@@ -26,7 +26,7 @@
 - wevtutil /?　を実行してヘルプとにらめっこ。ログ名の一覧を出してくれそうなコマンドは何か？
 - そのコマンドと、Measure-Objectを組合せて回答を導く。
 
-![](./img/s3/2023/07/範囲を選択_332.png)
+![](./images/2023_07_f4b1817f.png)
 
 ####  What event files would be read when using the **query-events** command?
 
@@ -35,7 +35,7 @@
 - ヘルプコマンドをよく読む。
 - 説明が書いてあるので、その部分から、回答のフォーマットに合わせて抜粋。
 
-![](./img/s3/2023/07/範囲を選択_333.png)
+![](./images/2023_07_9fb0d5ac.png)
 
 ####  What is the **VALUE** for **/q**?
 
@@ -43,7 +43,7 @@
 
 同じくマニュアルをよく読み、回答フォーマットに合わせて抜粋。
 
-![](./img/s3/2023/07/範囲を選択_346.png)
+![](./images/2023_07_eea2142a.png)
 
 ### Task4
 
@@ -65,7 +65,7 @@ PS C:\Users\Administrator> (Get-WinEvent -ListProvider Microsoft-Windows-PowderS
 
 ドキュメントをよく読む。
 
-![](./img/s3/2023/07/範囲を選択_347.png)
+![](./images/2023_07_8a548532.png)
 
 ####  When using the **FilterHashtable** parameter and filtering by level, what is the value for **Informational**?
 
@@ -99,7 +99,7 @@ PS C:\Users\Administrator> Get-WinEvent -FilterHashTable @{ LogName='Application
 
 - プロバイダ名は一番わかり易いところに表示されているので、場所を覚えておく。
 
-![](./img/s3/2023/07/範囲を選択_002.bmp)
+![](./images/2023_07_2d7249e9.bmp)
 
 ### Task7
 
@@ -116,11 +116,11 @@ PS C:\Users\Administrator> Get-WinEvent -FilterHashTable @{ LogName='Application
 
 - EventID 「104」、Task Category 「Log clear」あたりで抽出。
 
-![](./img/s3/2023/07/範囲を選択_007.bmp)
+![](./images/2023_07_f8582e32.bmp)
 
 #### What is the name of the computer?
 
-![](./img/s3/2023/07/範囲を選択_009.bmp)
+![](./images/2023_07_d3eada54.bmp)
 
 #### **What is the name of the first variable within the PowerShell command?**
 
@@ -130,7 +130,7 @@ PS C:\Users\Administrator> Get-WinEvent -FilterHashTable @{ LogName='Application
 - ログクリアなどから離れて、新たにPowerShellの最初の変数名を探す。
 - Filterから、ログソースをPower Shellで検索して、一番最初のレコードを確認する。
 
-![](./img/s3/2023/07/範囲を選択_010.bmp) ![](./img/s3/2023/07/範囲を選択_014.bmp)
+![](./images/2023_07_b9a7346e.bmp) ![](./images/2023_07_fd2d6493.bmp)
 
 #### What is the **Group Security ID** of the group she enumerated?
 
@@ -138,7 +138,7 @@ What C2 is the adve
 
 次のお題を終わらせて、対象なるEventIDを確定させてからの方がやりやすい。
 
-![](./img/s3/2023/07/範囲を選択_017.bmp)
+![](./images/2023_07_acf3389e.bmp)
 
 #### What is the event ID?
 

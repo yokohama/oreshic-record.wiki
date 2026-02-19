@@ -35,7 +35,7 @@ $ namp -sL -Pn 10.10.0-255.101-125
 - シミュレーターで以下のようにpingをセットして実行する。
 - pingが実行される前にARPでどの様なやり取りがされているかをログから確認する。
 
-![](./img/s3/2023/12/範囲を選択_036.jpg)
+![](./images/2023_12_3d60b0a3.jpg)
 
 #### What is the type of packet that computer1 received before being able to send the ping?
 
@@ -49,7 +49,7 @@ $ namp -sL -Pn 10.10.0-255.101-125
 
 - 以下のようにシミュレーターをセットして、ログでARPの動きを確認する。
 
-![](./img/s3/2023/12/範囲を選択_037.jpg)
+![](./images/2023_12_f08f1020.jpg)
 
 ####  What is the name of the first device that responded to the second ARP Request?
 
@@ -67,7 +67,7 @@ $ namp -sL -Pn 10.10.0-255.101-125
 - ARPレスポンスが返ってくるHOSTの数を確認する。
 - ここで抑えておきたいことは、「別ネットワークからARPは返ってこない」。
 
-![](./img/s3/2023/12/範囲を選択_038.jpg)
+![](./images/2023_12_ae5d2b31.jpg)
 
 ### Task6
 

@@ -16,11 +16,11 @@ Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Practice\Filtering.evt
 
 これだとものすごく時間がかかるので、「Count」なんかをうまく使う方法を検討した方がいい。
 
-![](./img/s3/2023/07/範囲を選択_021.bmp)
+![](./images/2023_07_511f38aa.bmp)
 
 以下の様にEvent Viewerからも確認できる。
 
-![](./img/s3/2023/07/範囲を選択_019.bmp) ![](./img/s3/2023/07/範囲を選択_020.bmp)
+![](./images/2023_07_24a5d45a.bmp) ![](./images/2023_07_5ca241ba.bmp)
 
 ### Task6
 
@@ -34,7 +34,7 @@ Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Practice\Filtering.evt
 PS> Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Practice\Hunting_Mimikatz.evtx -FilterXPath '*/System/EventID=10 and */EventData/Data[@Name="TargetImage"] and */EventData/Data="C:\Windows\system32\lsass.exe"' | Format-List -Property *
 ```
 
-![](./img/s3/2023/07/範囲を選択_022.bmp)
+![](./images/2023_07_55b12f7d.bmp)
 
 ### Task10
 
@@ -48,7 +48,7 @@ PS> Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Practice\Hunting_M
 Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Investigations\Investigation-1.evtx -FilterXPath '*/System/EventID=13' | Format-List -property *
 ```
 
-![](./img/s3/2023/07/範囲を選択_023.bmp)
+![](./images/2023_07_c76b9960.bmp)
 
 ####  What is the device name when being called by RawAccessRead in Investigation 1?
 
@@ -58,7 +58,7 @@ Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Investigations\Investi
 - Task Categoryの列に注目。
 - 怪しいレコードの中身をチェック。
 
-![](./img/s3/2023/07/範囲を選択_024.bmp)
+![](./images/2023_07_4d219571.bmp)
 
 #### What is the first exe the process executes in Investigation 1?
 
@@ -68,7 +68,7 @@ Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Investigations\Investi
 - 要は、前の問題に引き続き、RawAccessReadがおこなわれた直後に実行されたexeはなんですか？と理解すればよい。
 - プロセスが実行された時のTask Categoryに注目して時系列で対象のレコードを探す。
 
-![](./img/s3/2023/07/範囲を選択_025.bmp)
+![](./images/2023_07_7e092f95.bmp)
 
 #### What is the full path of the payload in Investigation 2?
 
@@ -80,7 +80,7 @@ Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Investigations\Investi
 PS> Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Investigations\Investigation-2.evtx
 ```
 
-![](./img/s3/2023/07/範囲を選択_027.bmp)
+![](./images/2023_07_e137495f.bmp)
 
 - 3件しかないので、じっくりと見ていく。プロセス・クリエイトが2件、ネットワーク接続が1件。
 - 一番古いイベントから確認。
@@ -89,7 +89,7 @@ PS> Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Investigations\Inv
 PS C:\Windows\system32> (Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Investigations\Investigation-2.evtx)[2] | Format-List -property *
 ```
 
-![](./img/s3/2023/07/範囲を選択_028.bmp)
+![](./images/2023_07_471671ef.bmp)
 
 - なにか色々書かれている。
 - 次のイベントを確認する。
@@ -98,7 +98,7 @@ PS C:\Windows\system32> (Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenari
 PS C:\Windows\system32> (Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Investigations\Investigation-2.evtx)[1] | Format-List -property *
 ```
 
-![](./img/s3/2023/07/範囲を選択_029.bmp)
+![](./images/2023_07_5abc5b7e.bmp)
 
 - この様に、2個めのイベントではどこかに通信（ポート: 4443）をしている。
 - 最初のキャプチャーのログをよく見ると回答がわかる。TempやTmeporaryなどから実行されているプロセスは怪しい。
@@ -127,7 +127,7 @@ PS C:\Windows\system32> (Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenari
 PS> Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Investigations\Investigation-3.1.evtx
 ```
 
-![](./img/s3/2023/07/範囲を選択_033.bmp)
+![](./images/2023_07_874f9b33.bmp)
 
 - 全部で9件。
 - 質問は「怪しいIP」なので3で絞る。
@@ -136,7 +136,7 @@ PS> Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Investigations\Inv
  Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Investigations\Investigation-3.1.evtx
 ```
 
-![](./img/s3/2023/07/範囲を選択_034.bmp)
+![](./images/2023_07_d02f0401.bmp)
 
 - 一番古いログから見て、IPを探す。
 
@@ -184,7 +184,7 @@ PS> (Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Investigations\In
 
 - 結構ある
 
-![](./img/s3/2023/07/範囲を選択_035.bmp)
+![](./images/2023_07_0a322c2f.bmp)
 
 - カウントすると、24件。
 
@@ -220,7 +220,7 @@ PS> (Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Investigations\In
 - ProcessCreateがいくつかあるので、詳細を確認する。
 - schtasks.exeから実行されているプロセスが見つかる。
 
-![](./img/s3/2023/07/範囲を選択_036.bmp)
+![](./images/2023_07_a31915e9.bmp)
 
 #### What is the IP of the adversary in Investigation 4?
 
@@ -232,7 +232,7 @@ PS> (Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Investigations\In
 PS> (Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Investigations\Investigation-4.evtx)
 ```
 
-![](./img/s3/2023/07/範囲を選択_037.bmp)
+![](./images/2023_07_bf20f3b4.bmp)
 
 - 一番古いログの「DestinationIsIpv6」を確認。
 
@@ -253,4 +253,4 @@ PS> (Get-WinEvent -Path C:\Users\THM-Analyst\Desktop\Scenarios\Investigations\In
 - ログに出ているホスト名から探る。
 - empirec2で検索。
 
-![](./img/s3/2023/07/範囲を選択_039.bmp)
+![](./images/2023_07_dbc5e66e.bmp)

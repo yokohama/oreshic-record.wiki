@@ -31,20 +31,20 @@ $ sudo apt purge
 
 以下キャプチャーの通りに進めます。
 
-![](./img/s3/2025/01/image-3.png) ![](./img/s3/2025/01/image-1.png) ![](./img/s3/2025/01/image-4.png)
+![](./images/2025_01_292d6115.png) ![](./images/2025_01_4e60f3f2.png) ![](./images/2025_01_805ac11d.png)
 
-![](./img/s3/2025/01/image-5.png)
+![](./images/2025_01_2b03074d.png)
 
-![](./img/s3/2025/01/image-6.png)
+![](./images/2025_01_550b7aad.png)
 
-![](./img/s3/2025/01/image-7.png)
+![](./images/2025_01_e243ce9b.png)
 
 ここで、再起動します。
 
 ### 入力切替のキーバインドを、「Control + Space」に変更
 
-![](./img/s3/2025/01/image-8.png)
+![](./images/2025_01_86ad3e7d.png)
 
 以下をクリックして、好きなものに変えることが出来ます。
 
-![](./img/s3/2025/01/image-9.png)
+![](./images/2025_01_23f62bc5.png)

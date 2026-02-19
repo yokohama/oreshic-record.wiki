@@ -16,7 +16,7 @@
 
 - Windows Updateを開いて、確認する。
 
-![](./img/s3/2023/11/範囲を選択_001-22.jpg)
+![](./images/2023_11_6e267efe.jpg)
 
 ### Task3
 

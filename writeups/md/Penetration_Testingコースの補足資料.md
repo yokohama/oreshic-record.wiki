@@ -192,4 +192,4 @@ Keywords:
 
 #### リバースシェル図解
 
-![](./img/s3/2023/11/Penetration-Testing補足資料-1-832x1024.png)
+![](./images/2023_11_db808988.png)

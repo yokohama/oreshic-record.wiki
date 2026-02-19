@@ -13,7 +13,7 @@
 - 対象となる「capitai-one」をグーグルで検索してみる。
 - 本物のサイトが出てくる。
 
-![](./img/s3/2023/08/範囲を選択_053.bmp)
+![](./images/2023_08_bc24526b.bmp)
 
 ### Task7
 
@@ -24,7 +24,7 @@
 - 「Phish3Case1-.eml」が対象のファイル。
 - このファイルをThunderBirdで開く。
 
-![](./img/s3/2023/08/範囲を選択_054.bmp)
+![](./images/2023_08_01949b89.bmp)
 
 #### What is the originating IP? Defang the IP address. 
 
@@ -32,7 +32,7 @@
 
 - ヘッダーをよく確認する。
 
-![](./img/s3/2023/08/範囲を選択_055.bmp)
+![](./images/2023_08_63b61f1f.bmp)
 
 #### From what you can gather, what do you think will be a domain of interest? Defang the domain.
 
@@ -40,7 +40,7 @@
 
 - 相手のドメインはなにか？と聞いているので、ヘッダーをよく見る。
 
-![](./img/s3/2023/08/範囲を選択_056.bmp)
+![](./images/2023_08_44970c63.bmp)
 
 #### What is the shortened URL? Defang the URL.
 
@@ -49,7 +49,7 @@
 - リンクになっている箇所を右クリック。
 - くれぐれもクリックしてリンク先を開かないように注意。
 
-![](./img/s3/2023/08/範囲を選択_057.bmp)
+![](./images/2023_08_58ac777e.bmp)
 
 - デファング記法とのことなので、CyberChefを使用すると便利。
 - 「Operations」のしたの「Serch」に、「url」と入れる。
@@ -57,7 +57,7 @@
 - 「Input」に対象のURLを入力。
 - 「Output」にデファングされたURLが表示される。
 
-![](./img/s3/2023/08/範囲を選択_058.bmp)
+![](./images/2023_08_c24aa583.bmp)
 
 ### Task8
 
@@ -67,33 +67,33 @@
 
 - AnyRunになれるつもりで画面操作を試してみる。
 
-![](./img/s3/2023/08/範囲を選択_059.bmp) 
+![](./images/2023_08_cd3531db.bmp) 
 
-![](./img/s3/2023/08/範囲を選択_060.bmp)
+![](./images/2023_08_27aff2b7.bmp)
 
 ####  What is the SHA 256 hash for the PDF file?
 
 ##### 考え方）
 
-![](./img/s3/2023/08/範囲を選択_061.bmp)
+![](./images/2023_08_02f294d1.bmp)
 
 ####  What two IP addresses are classified as malicious? Defang the IP addresses. (answer: **IP_ADDR,IP_ADDR**)
 
 ##### 考え方）
 
 
-![](./img/s3/2023/08/範囲を選択_062.bmp) 
+![](./images/2023_08_4ed2e5e4.bmp) 
 
 
 
-![](./img/s3/2023/08/範囲を選択_063.bmp)
+![](./images/2023_08_140e75e0.bmp)
 
 
 ####  What Windows process was flagged as **Potentially Bad Traffic**?
 
 ##### 考え方）
 
-![](./img/s3/2023/08/範囲を選択_064.bmp)
+![](./images/2023_08_103f6765.bmp)
 
 ### Task9
 
@@ -101,7 +101,7 @@
 
 ##### 考え方）
 
-![](./img/s3/2023/08/範囲を選択_065.bmp)
+![](./images/2023_08_e724ed19.bmp)
 
 ####  What vulnerability does this malicious attachment attempt to exploit?
 
@@ -109,4 +109,4 @@
 
 - 「What vulnerability」が、「CVE」だと翻訳できるとわかりやすい。
 
-![](./img/s3/2023/08/範囲を選択_066.bmp)
+![](./images/2023_08_989c30e3.bmp)

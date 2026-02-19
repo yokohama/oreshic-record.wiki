@@ -16,13 +16,13 @@
 
 - `msconfig` を実行して確認
 
-![](./img/s3/2023/11/範囲を選択_001-19.jpg)
+![](./images/2023_11_4a834928.jpg)
 
 #### Whom is the Windows license registered to?
 
 - Toolsタブから、それっぽいツールをLaunchして確認しましょう。
 
-![](./img/s3/2023/11/範囲を選択_001-20.jpg)
+![](./images/2023_11_4e028ef6.jpg)
 
 #### What is the command for Windows Troubleshooting?
 
@@ -44,7 +44,7 @@
 
 - Computer Managementと対抗コマンド
 
-![](./img/s3/2023/11/範囲を選択_001-21.jpg)
+![](./images/2023_11_99f5c47d.jpg)
 
 #### What is the command to open Computer Management? (The answer is the name of the .msc file, not the full path)
 

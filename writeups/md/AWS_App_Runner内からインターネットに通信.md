@@ -10,7 +10,7 @@ App Runnerでさくっとサービスを起ち上げられるのは便利。
 
 ### AsIs
 
-![](./img/s3/2023/02/範囲を選択_109.png)
+![](./images/2023_02_4eb0644d.png)
 
 このとおり、NATもないため「App Runner」からはインターネットに出ることができません。
 
@@ -18,11 +18,11 @@ App Runnerでさくっとサービスを起ち上げられるのは便利。
 
 セキュリティグループのポリシーは、インバウンドは何も定義なし。アウトバウンドは全て許可にしてあります。
 
-![](./img/s3/2023/02/範囲を選択_111.png)
+![](./images/2023_02_d0e624a8.png)
 
 NATを用意する
 
-![](./img/s3/2023/02/範囲を選択_110.png)
+![](./images/2023_02_09da813e.png)
 
 こんな感じで、サブネットAにNATを「パブリック」で設置します。
 
@@ -30,7 +30,7 @@ NATを用意する
 
 Public Subnetように「routing table」を１つ作成し、Public Subnet Aを明示的に関連付けます。
 
-![](./img/s3/2023/02/範囲を選択_114.png)
+![](./images/2023_02_634b6e0b.png)
 
 この設定により、「Public Subnet A」内のインスタンスは IGW経由でインターネットにアクセスができるようになります。
 
@@ -38,7 +38,7 @@ Public Subnetように「routing table」を１つ作成し、Public Subnet Aを
 
 次に、Private Subnetように、もう一つ「routing table」を作成し、サブネットBとCを関連付けます。
 
-![](./img/s3/2023/02/範囲を選択_115.png)
+![](./images/2023_02_ad108af7.png)
 
 ポイントは、以下です。
 
@@ -47,7 +47,7 @@ Public Subnetように「routing table」を１つ作成し、Public Subnet Aを
 
 こんな感じになります。
 
-![](./img/s3/2023/08/a.png)
+![](./images/2023_08_09ff04f5.png)
 
 ### まとめ
 

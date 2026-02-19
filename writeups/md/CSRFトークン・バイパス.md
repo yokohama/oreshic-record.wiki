@@ -17,7 +17,7 @@ RailsやLaravelなどのフレームワークを使って基本的なログイ�
 
 認証が、ログインIDとパスワードだけの場合、ブルートフォースはシンプルだ。
 
-![](./img/s3/2023/02/範囲を選択_159.png)
+![](./images/2023_02_f53dd9b0.png)
 
 上記の様に、ひたすら赤矢印をPOSTして検証することができるので簡単だ。そもそも、最初の「GET」すら要らないで成立する。
 
@@ -27,11 +27,11 @@ RailsやLaravelなどのフレームワークを使って基本的なログイ�
 
 この場合、先程のようにPOST連打というわけにはいかない。
 
-![](./img/s3/2023/02/範囲を選択_160.png)
+![](./images/2023_02_d54745b8.png)
 
 この様に、いきなりPOST連打だと、CSRFトークン（毎度変わる）がセットされていないため、ブルートフォースは成立しない。すなわち、POSTする度にまず先にGETをして、cookeiとcsrfTokenを取得して、それを使ってPOSTする必要があるわけだ。図にすると以下のようになる。
 
-![](./img/s3/2023/02/範囲を選択_162.png)
+![](./images/2023_02_5e12f050.png)
 
 POSTの前に、上記の青矢印を実行する必要が有る。以下の手順で、ひたすら繰返して上げる必要が有る。
 
@@ -54,7 +54,7 @@ POSTの前に、上記の青矢印を実行する必要が有る。以下の手�
 - ブラウザから、ログインフォームに対して適当な値を入れてみる。以下の例だと、username=test、password=test。
 - Burp SuiteによりブラウザのリクエストがInterseptされて、詳細を見ることができる。
 
-![](./img/s3/2023/02/範囲を選択_163-3.png)
+![](./images/2023_02_0532cfd2.png)
 
 上記のような感じでPOSTする際に、「username」と「passowrd」だけでなく、「cookie(session)」と「csrfToken(上記では、loginToken)」もサーバーに送信されていることが解る。
 
@@ -62,7 +62,7 @@ POSTの前に、上記の青矢印を実行する必要が有る。以下の手�
 
 - Interceptしたリクエストを、「Intruder」に送る。
 
-![](./img/s3/2023/02/範囲を選択_164.png)
+![](./images/2023_02_7408b702.png)
 
 - Intruderで、辞書ファイルの設定する。
 
@@ -73,7 +73,7 @@ Intruderを開くと自動で、「cookie(session)」と「loginToken」と「us
 1.  １度「Crear」をクリックして全部対象から外す。
 2.  usernameのバリュー（上記の場合test）と、passwordのバリュー（上記の場合test）を選択して、手動で「Add」する。
 
-![](./img/s3/2023/02/範囲を選択_165-1.png)
+![](./images/2023_02_4cbcb45f.png)
 
 #### マクロの作成
 
@@ -81,24 +81,24 @@ Intruderを開くと自動で、「cookie(session)」と「loginToken」と「us
 - Settingsの別ウィンドウが開くので、「Project」「Sessions」を選択
 - 「Macros」の「Add」をクリック。
 
-![](./img/s3/2023/02/範囲を選択_167.png)
+![](./images/2023_02_e4269f32.png)
 
 - リクエストの履歴が表示されるので、マクロに使用したいリクエストを選択。
 
 今回の場合は、POST前のGETをマクロに使用したいので、それを探して選択する。
 
-![](./img/s3/2023/02/範囲を選択_169.png)
+![](./images/2023_02_9d1dc2fe.png)
 
 以下の画面になるので、適当に名前を付けて「OK」ボタンを押してマクロを保存する。
 
-![](./img/s3/2023/02/範囲を選択_171.png)
+![](./images/2023_02_c83dcb73.png)
 
 #### 作成したマクロを実行したいリクエストに紐付ける
 
 - 上記までの操作をすると、カレントのコンテキストは、「Settings」の「Project」の「Sessions」に戻るはずなので、そのまま上の方の「Session handling rules」までスクロールする。
 - 「Add」を押す。
 
-![](./img/s3/2023/02/範囲を選択_172.png)
+![](./images/2023_02_b79964b7.png)
 
 そうすると、「Session handling rule editor」のウィンドウが開く。「Details」と「Scope」の２つのタブがあり、「Scope」を開く。
 
@@ -106,18 +106,18 @@ Intruderを開くと自動で、「cookie(session)」と「loginToken」と「us
 - 「Include in scope」で、今回対象のUILを「Use custom scope」で「Add」する。
 - 「OK」ボタンを押す。
 
-![](./img/s3/2023/02/範囲を選択_175.png)
+![](./images/2023_02_a3aa5fd1.png)
 
 次に、「Details」をクリックする。
 
 - 「Rule description」に解りやすいルール名を付ける
 - 「Rule actions」で、「Add」を押して、「Run a macro」をクリック
 
-![](./img/s3/2023/02/範囲を選択_178.png)
+![](./images/2023_02_2d916b9b.png)
 
 そうるすと、以下の画面となる。
 
-![](./img/s3/2023/02/範囲を選択_179.png)
+![](./images/2023_02_30935d23.png)
 
 この画面は、
 
@@ -134,13 +134,13 @@ Intruderを開くと自動で、「cookie(session)」と「loginToken」と「us
 
 さて、ここまで来たら、最初に定義したこの図を達成したことになる。
 
-![](./img/s3/2023/02/範囲を選択_162.png)
+![](./images/2023_02_5e12f050.png)
 
 #### Intruderの実行
 
 「Start attack」を押して、Intruder（ブルートフォース）を実行する。
 
-![](./img/s3/2023/02/範囲を選択_180.png)
+![](./images/2023_02_42189592.png)
 
 これにて、POST連発のブルートフォースではなく、
 

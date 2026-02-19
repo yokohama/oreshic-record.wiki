@@ -32,7 +32,7 @@ alert tcp any 80 <> any 80 (msg:"HTTP"; sid:1000001; rev:1;)
 sudo snort -c local.rules -ve  -r mx-3.pcap -n 63
 ```
 
-![](./img/s3/2023/05/範囲を選択_156.png)
+![](./images/2023_05_99a4e495.png)
 
 ```
 ```
@@ -47,7 +47,7 @@ THMあるある。勘弁してほしい。。。
 sudo snort -c local.rules -n62 -dev -r mx-3.pcap
 ```
 
-![](./img/s3/2023/05/範囲を選択_157.png)
+![](./images/2023_05_cbcc3226.png)
 
 Seqナンバーではなくて、Ackナンバーが正解。
 
@@ -65,7 +65,7 @@ sudo snort -r snort.log.1685430733 -d "tcp and port 21" -n 10
 
 結果から頑張って、サービスソフト名っぽい文字列を探す。
 
-![](./img/s3/2023/05/範囲を選択_158.png)
+![](./images/2023_05_5359dd9f.png)
 
 ### Write a rule to detect failed FTP login attempts in the given pcap. What is the number of detected packets?
 
@@ -83,7 +83,7 @@ sudo snort -r snort.log.1685430733 -d "tcp and port 21" -n 10
 
 実際のログの結果はこんな感じ。
 
-![](./img/s3/2023/05/範囲を選択_165.png)
+![](./images/2023_05_26e0f759.png)
 
 ### Write a rule to detect failed FTP login attempts with "Administrator" username but a bad password or no password. What is the number of detected packets?
 
@@ -116,7 +116,7 @@ sudo snort -r snort.log.1685430733 -d "tcp and port 21" -n 10
 $ sudo snort -c local.rules -dev -l . -r ftp-png-gif.pcap
 ```
 
-![](./img/s3/2023/06/範囲を選択_167.png)
+![](./images/2023_06_fac804b9.png)
 
 作成されたログファイルをダンプ
 
@@ -124,7 +124,7 @@ $ sudo snort -c local.rules -dev -l . -r ftp-png-gif.pcap
 $ sudo snort -d -r snort.log.1685584432
 ```
 
-![](./img/s3/2023/06/範囲を選択_166.png)
+![](./images/2023_06_c9706a8e.png)
 
 ### Investigate the logs and identify the image format embedded in the packet.
 
@@ -132,7 +132,7 @@ $ sudo snort -d -r snort.log.1685584432
 
 1つ前の問題と考え方も手順も同じ。しかしファイル形式のバイナリ一覧にGIFは２つあるので、注意。
 
-![](./img/s3/2023/06/範囲を選択_168.png)
+![](./images/2023_06_01df8c70.png)
 
 ### Task5
 
@@ -184,11 +184,11 @@ $ cat alert
 
 以下のsidの部分が使える。
 
-![](./img/s3/2023/06/範囲を選択_174.png)
+![](./images/2023_06_04500d80.png)
 
 ### ヒント
 
-![](./img/s3/2023/06/範囲を選択_175.png)
+![](./images/2023_06_ad96cc42.png)
 
 ### Use local-1.rules empty file to write a new rule to detect packet payloads **between 770 and 855 bytes**. What is the number of detected packets?
 
@@ -204,11 +204,11 @@ $ cat alert
 - １つ前のタスクで生成した、snort.logファイルをダンプする。
 - 内容をよく見る。
 
-![](./img/s3/2023/06/範囲を選択_176.png)
+![](./images/2023_06_8990e6c8.png)
 
 ### What** **is the IP ID of the corresponding packet?
 
-![](./img/s3/2023/06/範囲を選択_177.png)
+![](./images/2023_06_6223f52a.png)
 
 ### What is the attacker's command?
 
