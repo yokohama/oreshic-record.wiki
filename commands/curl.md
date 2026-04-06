@@ -1,4 +1,4 @@
-# Linpeaseの実行(オンザフライ)
+# linpeasの実行(オンザフライ)
 
 ## Message
 

@@ -23,4 +23,31 @@ xfreerdp3 /v:xx.xx.xx.xx /u:administrator /p: /cert:ignore
 
 ## Tag
 
-rdp
+# xfreerdp3でのエラー回避
+
+## Message
+
+以下のようなエラーが出た場合。`/tls:seclevel:0` フラグを追加する。
+
+```
+[08:43:43:451] [29878:000074b8] [WARN][com.freerdp.client.x11] - [load_map_from_xkbfile]:     : keycode: 0x5d -> no RDP scancode found
+[08:43:43:451] [29878:000074b8] [WARN][com.freerdp.client.x11] - [load_map_from_xkbfile]: MDSW: keycode: 0xcb -> no RDP scancode found
+[08:43:43:876] [29878:000074b8] [ERROR][com.freerdp.crypto] - [freerdp_tls_handshake]: BIO_do_handshake failed
+[08:43:43:876] [29878:000074b8] [ERROR][com.freerdp.core] - [transport_default_connect_tls]: ERRCONNECT_TLS_CONNECT_FAILED [0x00020008]
+```
+
+## Command
+
+```bash pty
+xfreerdp3 /v:10.48.189.185 /u:user /p:password321 /cert:ignore /tls:seclevel:0
+```
+
+## Result
+
+```bash stdout
+
+```
+
+## Tag
+
+BIO_do_handshake,failed,ERRCONNECT_TLS_CONNECT_FAILED

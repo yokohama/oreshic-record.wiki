@@ -79,3 +79,6 @@ linpeasの以下の部分も確認ポイント
 ╔══════════╣ Searching passwords in history files
 /home/user/.bash_history:mysql -h somehost.local -uroot -ppassword123
 ```
+
+## Tag
+priv

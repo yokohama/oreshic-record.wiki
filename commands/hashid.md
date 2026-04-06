@@ -35,7 +35,7 @@ Analyzing '$6$rounds=5000$saltstring$adDbXsJjcDlq2662QPgd.tkSOVoYpR0kF2qVf5dyFzG
 ## Command
 
 ```bash batch
-hashid -j /tmp/hash.txt
+hashid -m /tmp/hash.txt
 ```
 
 ## Result

