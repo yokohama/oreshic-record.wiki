@@ -113,3 +113,40 @@ Starting gobuster in directory enumeration mode
 ## Tag
 
 {none}
+
+# 転送先まで判断
+
+## Message
+
+`-r`をつけることによりリダイレクト先の存在を判定可能
+
+## Command
+
+```bash batch
+gobuster dir --url http://192.168.1.1 -w /usr/share/wordlists/SecLists/Discovery/Web-Content/raft-small-directories.txt -r
+```
+
+## Result
+
+```bash stdout
+===============================================================
+Gobuster v3.8
+by OJ Reeves (@TheColonial) & Christian Mehlmauer (@firefart)
+===============================================================
+[+] Url:                     http://192.168.1.1
+[+] Method:                  GET
+[+] Threads:                 10
+[+] Wordlist:                /usr/share/wordlists/SecLists/Discovery/Web-Content/raft-small-directories.txt
+[+] Negative Status codes:   404
+[+] User Agent:              gobuster/3.8
+[+] Follow Redirect:         true
+[+] Timeout:                 10s
+===============================================================
+Starting gobuster in directory enumeration mode
+===============================================================
+
+```
+
+## Tag
+
+リダイレクト

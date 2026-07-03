@@ -21,25 +21,27 @@ echo -n | xclip -selection clipboard
 ## Tag
 
 clip,xclip
-# {none}
+
+# 改行なしでbase64エンコード
 
 ## Message
 
-{none}
+base64はエンコード時に76文字で改行が入る。
+これを1行で出したい場合のオプション。
 
 ## Command
 
 ```bash batch
-echo hoge
+echo 'こんにちはこんばんはおはようさよならありがとうごめんなさい' | base64 -w0
 ```
 
 ## Result
 
 ```bash stdout
-hoge
+こんにちはこんばんはおはようさよならありがとうごめんなさい
 
 ```
 
 ## Tag
 
-{none}
+base64,改行

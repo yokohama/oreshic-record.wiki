@@ -33,4 +33,4 @@ admin:1001:aad3b435b51404eeaad3b435b51404ee:a9fdfa038c4b75ebc76dc855dd74f0da:::
 
 ## Tag
 
-Mimikatz, NTLM, win, priv
+Mimikatz, NTLM, win, priv, NTLM, ハッシュ, hash, pypy

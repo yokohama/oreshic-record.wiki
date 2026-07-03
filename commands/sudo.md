@@ -193,3 +193,24 @@ Interrupted, exiting...
 ## Tag
 
 samba,SMB,共有
+# ポート指定
+
+## Message
+
+80番を指定。`port 80` の代わりに、`icmp` 等もできる
+
+## Command
+
+```bash batch
+sudo tcpdump -i tun0 port 80
+```
+
+## Result
+
+```bash stdout
+
+```
+
+## Tag
+
+tcpdump,ポート

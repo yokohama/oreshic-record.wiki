@@ -238,4 +238,4 @@ whoami
 ```
 
 ## Tag
-Rogue,Potato,win,priv
+Rogue,Potato,win,priv,仕様
