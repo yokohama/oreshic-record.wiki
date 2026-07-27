@@ -104,3 +104,7 @@ bin  boot  cdrom  dev  etc  home  lib  lib32  lib64  libx32  lost+found  media  
 root@451a56c8498f:/# cat /mnt/root/secret.txt 
 root only
 ```
+
+## Tag
+
+docker, priv
