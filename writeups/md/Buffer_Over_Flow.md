@@ -801,3 +801,7 @@ $ python3 exploit.py
 ```
 
 ![](./images/2023_05_ad77f21b.png)
+
+
+## Tag
+バッファ,オーバー,フロー,buffer,over,flow,Immunity,Debugger,mona,シェルコード

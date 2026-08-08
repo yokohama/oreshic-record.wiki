@@ -148,3 +148,6 @@ Intruderを開くと自動で、「cookie(session)」と「loginToken」と「us
 2.  POSTの際に、cookie(session)と、csrfTokenをセットしてブルートフォースを実行
 
 を、指定した辞書ファイルのワード数分、繰返しブルートフォースできる。
+
+## Tag
+csrf,token,cookie,バイパス,トークン,burp

@@ -16,3 +16,6 @@ WSL2と、VM Wareを同時に使うことが多いのですが、VMwareのCPU設
   - 「windowsセキュリティ」＞「デバイスセキュリティ」＞「コア分離」＞メモリ整合性＝＞ON
 
 ![](./images/2025_02_1a2e49db.png) ![](./images/2025_02_6e3b1826.png)
+
+## Tag
+CPU,cpu,viartual,technology
