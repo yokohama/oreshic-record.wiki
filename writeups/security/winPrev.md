@@ -11,7 +11,7 @@ get-command xxxxx
 - サービスの一覧。これだけだとあまり意味がないので、後の `get-wmiobject win32_service` を使用した方がいい。
 
 ```ps1
-sc.exe 
+sc.exe query
 ```
 
 - 特定サービスの設定の確認

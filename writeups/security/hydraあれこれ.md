@@ -30,4 +30,4 @@ The session file ./hydra.restore was written. Type "hydra -R" to resume session.
 
 ## Tag
 
-hydra
+hydra, ssh

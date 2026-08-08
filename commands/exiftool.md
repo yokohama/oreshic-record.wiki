@@ -166,4 +166,4 @@ exiftool -a -G1 /mnt/c/Users/yuhei/OneDrive/デスクトップ/tools/sample/taiy
 
 ## Tag
 
-メタ, foca, ファイル, osint
+メタ, foca, ファイル, osint, meta, pdf, word, xlsx, docx, excel, ppt, pptx

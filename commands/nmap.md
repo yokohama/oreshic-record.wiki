@@ -417,3 +417,51 @@ PORT      STATE SERVICE
 ## Tag
 
 {none}
+# nmap定番(基本スクリプト併用)
+
+## Message
+
+{none}
+
+## Command
+
+```bash batch
+nmap -Pn -n 192.168.220.99 -sC -sV -p- --open -T4
+```
+
+## Result
+
+```bash stdout
+Starting Nmap 7.95 ( https://nmap.org ) at 2026-08-07 15:32 JST
+Nmap scan report for 192.168.220.99
+Host is up (0.072s latency).
+Not shown: 61967 closed tcp ports (reset), 3554 filtered tcp ports (no-response)
+Some closed ports may be reported as filtered due to --defeat-rst-ratelimit
+PORT      STATE SERVICE       VERSION
+21/tcp    open  ftp           FileZilla ftpd 0.9.60 beta
+22/tcp    open  ssh           OpenSSH for_Windows_8.1 (protocol 2.0)
+135/tcp   open  msrpc         Microsoft Windows RPC
+139/tcp   open  netbios-ssn   Microsoft Windows netbios-ssn
+445/tcp   open  microsoft-ds?
+3389/tcp  open  ms-wbt-server Microsoft Terminal Services
+5040/tcp  open  unknown
+8089/tcp  open  http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+49664/tcp open  msrpc         Microsoft Windows RPC
+49665/tcp open  msrpc         Microsoft Windows RPC
+49666/tcp open  msrpc         Microsoft Windows RPC
+49667/tcp open  msrpc         Microsoft Windows RPC
+49668/tcp open  msrpc         Microsoft Windows RPC
+49669/tcp open  msrpc         Microsoft Windows RPC
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Host script results:
+|_smb2-time: Protocol negotiation failed (SMB2)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 627.08 seconds
+
+```
+
+## Tag
+
+{none}

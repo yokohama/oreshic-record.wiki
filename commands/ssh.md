@@ -27,5 +27,33 @@ ssh -oHostKeyAlgorithms=+ssh-rsa user@10.49.169.50
 ```
 
 ## Tag
+oHostKeyAlgorithms
 
-no,matching,host,key,type,rsa
+# sshポートフォワーディング
+
+## Message
+
+- `-N` コマンド入力ではない（トンネル）
+- `-f` バックグラウンドで実行
+- `-L` 転送設定 {ローカルポート}:{リモートIP}:{リモートポート}
+
+これで、自分の `8080` につなぐと、F/W内のPCの、 `80` に転送される。
+
+## Command
+
+```bash pty
+ssh -N -f -L 8080:{F/W内の転送先PCのIP}:80 {user名}@$R
+```
+
+## Result
+
+```bash stdout
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+user@xx.xx.xx.xx's password: 
+
+```
+
+## Tag
+ポート,フォワーディング,port,forward,pivot,ピボット
