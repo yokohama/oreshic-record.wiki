@@ -28,6 +28,7 @@ xfreerdp3 /v:xx.xx.xx.xx /u:administrator /p: /cert:ignore
 ## Message
 
 以下のようなエラーが出た場合。`/tls:seclevel:0` フラグを追加する。
+`/tls:seclevel:0` の代わりに、`sec:rdp` でもいけた。
 
 ```
 [08:43:43:451] [29878:000074b8] [WARN][com.freerdp.client.x11] - [load_map_from_xkbfile]:     : keycode: 0x5d -> no RDP scancode found

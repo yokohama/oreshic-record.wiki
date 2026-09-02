@@ -46,4 +46,4 @@ Successfully processed 1 files; Failed processing 0 files
 
 ## Tag
 
-{none}
+icacls,acl,権限,win

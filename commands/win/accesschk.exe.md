@@ -139,4 +139,4 @@ READ_CONTROL
 
 ## Tag
 
-ファイル,権限,win
+ファイル,権限,win,accesschk
