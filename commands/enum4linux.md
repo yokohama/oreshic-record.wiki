@@ -9,7 +9,7 @@
 ## Command
 
 ```bash batch
-enum4linux -a 192.168.1.1
+enum4linux -a $R
 ```
 
 ## Result
@@ -32,7 +32,7 @@ enum4linux -a 192.168.1.1
 ## Command
 
 ```bash batch
-enum4linux -G 192.168.1.1
+enum4linux -G $R
 ```
 
 ## Result
@@ -73,7 +73,7 @@ Known Usernames .. administrator, guest, krbtgt, domain admins, root, bin, none
 ## Command
 
 ```bash batch
-enum4linux -S 192.168.1.1
+enum4linux -S $R
 ```
 
 ## Result
